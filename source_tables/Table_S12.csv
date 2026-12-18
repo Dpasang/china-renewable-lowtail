@@ -1,0 +1,11 @@
+Item,Verified rule
+Calendar,Fixed 365 calendar-day index; 29 February uses 28 February
+Missing CF,Common 3784-cell support finite throughout both resources; no missing-to-non-event conversion in reported support
+SPEI plotting position,"(rank − 0.44)/(m + 0.12), retaining original reference length m"
+SPEI finite samples,Fewer than ten finite references produces missing output
+SPEI interpolation,Linear empirical interpolation; endpoint values outside reference support
+SPEI probability limits,Final clipping to 0.0001–0.9999
+Thirty-year endpoint values,Approximately −2.08373 and +2.08373; severity saturates outside reference support
+Recomputed baseline thresholds,Maximum P10 difference from stored five-model threshold tables is 2.98 × 10⁻⁸ CF
+Input inventory,"input_file_manifest.csv records absolute input paths, byte sizes and modification times"
+Runtime and code versions,reproducibility_audit.json records package versions and source SHA256 hashes

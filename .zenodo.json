@@ -1,0 +1,34 @@
+{
+  "title": "China renewable-resource low-tail analysis: code and derived data",
+  "upload_type": "software",
+  "description": "Analysis code and derived numerical results supporting the manuscript Warming increases joint wind-solar low-output frequency in China mainly through marginal changes. Software is MIT licensed; original derived data and documentation are CC BY 4.0, with third-party exceptions documented separately. Includes threshold/reference sensitivities, matched historical evaluation, conversion tests and plotting workflows. Original daily third-party forcing grids are not redistributed.",
+  "creators": [
+    {
+      "name": "Ning, LiKe",
+      "affiliation": "Department of Earth System Science, Tsinghua University",
+      "orcid": "0000-0002-5017-7467"
+    },
+    {
+      "name": "Luo, Yong",
+      "affiliation": "Department of Earth System Science, Tsinghua University"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "China",
+    "compound renewable-energy drought",
+    "ISIMIP3b",
+    "low-tail validation",
+    "hydropower"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Dpasang/china-renewable-lowtail/tree/v1.0.0",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Funded by Xizang Science and Technology Plan Project (XZ202403ZY0018). No DOI has yet been assigned. Check the mixed software/data licensing notice before depositing."
+}

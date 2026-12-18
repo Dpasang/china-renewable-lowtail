@@ -1,0 +1,30 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the analysis code and derived data. The related manuscript is not asserted to be published.",
+  "type": "software",
+  "title": "China renewable-resource low-tail analysis: code and derived data",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "family-names": "Ning",
+      "given-names": "LiKe",
+      "affiliation": "Department of Earth System Science, Tsinghua University",
+      "orcid": "https://orcid.org/0000-0002-5017-7467"
+    },
+    {
+      "family-names": "Luo",
+      "given-names": "Yong",
+      "affiliation": "Department of Earth System Science, Tsinghua University"
+    }
+  ],
+  "repository-code": "https://github.com/Dpasang/china-renewable-lowtail",
+  "url": "https://github.com/Dpasang/china-renewable-lowtail",
+  "license": "MIT",
+  "keywords": [
+    "China",
+    "compound renewable-energy drought",
+    "ISIMIP3b",
+    "low-tail validation",
+    "hydropower"
+  ]
+}

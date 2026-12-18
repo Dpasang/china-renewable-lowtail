@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+external/
+l1_out/
+l2_out/
+l3_out/
+l5_out/
+figures_nature/
+Figure_01.pdf
+lowtail/figure*.png
+lowtail/figure*.pdf
+lowtail/DONE*
+lowtail/cmfd_*.npz
+lowtail/thresholds_*.npz
+lowtail/common_support.npz
+.DS_Store

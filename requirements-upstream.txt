@@ -1,0 +1,8 @@
+-r requirements.txt
+scipy>=1.14,<2
+xarray>=2025.1
+netCDF4>=1.7
+h5netcdf>=1.6
+h5py>=3.12
+cftime>=1.6
+geopandas>=1.0

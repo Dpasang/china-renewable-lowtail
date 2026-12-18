@@ -1,0 +1,6 @@
+Metric,n pairs,Paired median Δ,Positive signs,Paired relative median,Ensemble median Δ
+P(A) PV,8,0.0244,87.5%,+22.6%,+0.0264
+P(B) wind,8,0.0398,100%,+36.1%,+0.0464
+P(J) joint,8,0.0080,100%,+67.5%,+0.0086
+P(H) drought,8,0.2631,100%,+114.3%,+0.2479
+P(T) triple,8,0.0079,100%,+368.6%,+0.0083

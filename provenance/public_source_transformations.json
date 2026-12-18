@@ -1,0 +1,161 @@
+{
+  "source_snapshot": "2026-12-17 peer-review package",
+  "operations": [
+    {
+      "path": "processing/aggregate_h08_spei.py",
+      "original_sha256": "3f2ea617d80ad396558503d0eb63888c8184fdddd264d8b0ff1b30308ae47f78",
+      "public_sha256": "de1bf61324907b264b716773f4fcaee55e2a31c38575333b33a1a0520722d16b",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/bias_stability.py",
+      "original_sha256": "dbb96a8928250152993ba4ac99d01da9d236977140f4776343b9a85665400fcc",
+      "public_sha256": "12a7ac26cbd87df1954d0bbbba23980f3b260952568d2b36c91cc44474ec9730",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/cmfd_cf_validation.py",
+      "original_sha256": "4b7eb03eaa4e9a51a75704d9e60fb4cc221b9420702450d24ee179cf4c775cf9",
+      "public_sha256": "9f01588db4fd6ec6bc6a2df1da4c6d5adbd223f658b5dd69e6c9026dcbb60c51",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/compare_h08_spei.py",
+      "original_sha256": "79f41cbe31ca44ee7bfc526d41b4c189346270ed735588dbb935179e08338afe",
+      "public_sha256": "7c085da344a19a9f02016d0a8589d0978dfd0116cd6eb07e6e97d82787708b74",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/compound_diagnostics.py",
+      "original_sha256": "37f29d552cab7cc32ca0b7be4f7e6131c200f929026427e30632da071bc18f9a",
+      "public_sha256": "dafec292707cc3fdba991869656f583d1d8c7404e7bece2df256837d1f8bf363",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/gmst_annual.py",
+      "original_sha256": "29bd6e7365850fb9b6b16849c06209ce32ebfb9608b1342690455f89e28d4935",
+      "public_sha256": "82e87b432ea44fbb969052be1b0616ee71a6874f29f4583308ab11264dcb17e3",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/gwl_core.py",
+      "original_sha256": "aa5f1d30f0e4e53d23020fb1beccedd14a995a16f494915773bb92e92a4c2b86",
+      "public_sha256": "ea1c66d9f1d53e0598cc258f163d6d050eef8f39514bec890f6cb36a92af2201",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/gwl_windows.py",
+      "original_sha256": "0e38bf809187e21ebd1badc4cb26b84f1a1617a99e14029c174d46cb718157ab",
+      "public_sha256": "97c1914227f8ad0db4d3280f7d1f17a44a3ead146099b2f9683c3a12a8a2f86a",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/h08_diagnostics.py",
+      "original_sha256": "7cf531f208501f2c4d941467bdd6521a3978357b4669583fb996c0fbfdd51b05",
+      "public_sha256": "b689d8abb1dbc065ecbb4e19db5cf073f27a1f64e2825cc704506a153f3685cd",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/hydroatlas_analysis.py",
+      "original_sha256": "1d83d96b5d38ed3b49e69e06fd0a3cb1a9632cc1f9872865b1e0456af5420849",
+      "public_sha256": "0377acf76c077f54e4f59d895012ffdb4eb38f779ec754d4824b0eddf986d23e",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/hydro_potential.py",
+      "original_sha256": "689218b4a089e062d43fbab374a1e0a53d7d416c19de77a15d4f8628e516ce25",
+      "public_sha256": "1d2cb5e97e40649efe586989165fd9cb192f1afa49ecd7fa82b880ef1cfffd69",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/hydro_potential_regions.py",
+      "original_sha256": "c26d7a3d76a1c5ee270a1097c1da6caa80773965c3a5e9c169e8ab9d23b8e532",
+      "public_sha256": "fed35c3f79b4ed3a396033eebdd81d5678978952a6120da8d5809480cc554623",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/l1_convert.py",
+      "original_sha256": "5d43c8e71f8779bb455658530331f2fc9df3f8d3a61ee7568f4fe19e40fe378f",
+      "public_sha256": "f99b1b138e1817453f2b0c2e7623a4259f1b4862a1341f949104c6151d114aa3",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/l1_hydro.py",
+      "original_sha256": "83a60c5414053783eb1523180a8310b1bdeef86340aec2a9912bcac60d05be44",
+      "public_sha256": "0444a57e8d59333dee6d249de4b11c111881f99153181a644e4a01ec26f299fa",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/l1_hydro_gwl.py",
+      "original_sha256": "bb7c5c81db8352ae412601a025be2fc38239b84555c293c664708ce6de7068dd",
+      "public_sha256": "9c9eb8d11f789473115e6741e4560eb71aab21e93b417ad434bece5737437159",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/l2_risk_gwl.py",
+      "original_sha256": "5c8b217abbcc1e0aae6e58b8b7f8b36b36a64fcc02655f54c0e8147a5c3f15a7",
+      "public_sha256": "6411224614d156695bd3199fafbb00e2c03c0d64e5485a213bc2fcc6bb5606b2",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/l3_compound_gwl.py",
+      "original_sha256": "83d2caf5a9e73c9152d9c26334b2a6ea4d8f406edf1a55d57103732c57bc3fb1",
+      "public_sha256": "315fe3c3c4c7e960b042e6d609dac63fcf92e8bde74bb087daeaa4c54bbbff52",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/l5_paired.py",
+      "original_sha256": "30abbfdb6851105c4d3443c3dc5b0c454142cd266b4c31e0fcc16937bf5d22af",
+      "public_sha256": "fda53c353d47981e5b525a8a85548d4c7e143c04d01a162e7c0fb824703d736a",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/paired_test.py",
+      "original_sha256": "61b37ff464798aae431a2ef12dad43860e74cb5316e17910e870fde16008ab66",
+      "public_sha256": "6ba96495732b3c4870b515c91485d822e415690ce39fe278a5c41bf1f5efeeae",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/pr_change_analysis.py",
+      "original_sha256": "e71e8cfcd49526e2f1a481215bea36d411b4ec9c99d28576160ea39c9c772d5e",
+      "public_sha256": "b0e0948049bf34166730cd07a18a1b4e19fa0149a92806b7b7ecc884e5aee2db",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "processing/pr_change_by_region.py",
+      "original_sha256": "657b0ec595b3ad467426ccca32dfcd9d1660ce1e094cefeef6375d03c40000cb",
+      "public_sha256": "ae92ea794ec4833c74e67a5a1246f1acabde80886d823aa26d25af41f57c0c6a",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "lowtail/audit_inputs.py",
+      "original_sha256": "5b61803fb1950addbd21c0a6afa558afad99d22171510fd851e6c8476e4406e2",
+      "public_sha256": "8079ccf45701d710d335d878ef6a50a6dc9545424a9e2ae3c717355f8c674af1",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "lowtail/check_results.py",
+      "original_sha256": "e06621a1c9eb13b0e59d14b60170707c2b551f160ae6305af095ef387524919e",
+      "public_sha256": "29f6f7fd41f4b69cc84fe5fcc6d94003000550304c9d01ba920b5ea3a3283887",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged. Consistency checks print the report by default; --write-report explicitly updates its file."
+    },
+    {
+      "path": "lowtail/lowtail_analysis.py",
+      "original_sha256": "41e750b1fd183916888d35796af2da9f4bd0efb164b5e503e9048b0e3cf314c9",
+      "public_sha256": "e2936741b023855f4d8913898067d2b560f3c4dd2656ca72ec3cc056c0b683d9",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    },
+    {
+      "path": "lowtail/summarize.py",
+      "original_sha256": "950e6fd654b6f550ef2f6a7daeaa8f83b058d2bca0e4085b131f04704bcd80d3",
+      "public_sha256": "4645d6d8331d6f9075cd2848f4ee0748d3a074ce78ec4ae0d90b59df29fe27df",
+      "change": "Resolve site-specific input roots through environment variables; scientific calculations unchanged."
+    }
+  ],
+  "excluded_files": [
+    "data_v3/geo/china_prov.json",
+    "data_v3/geo/china_regions_grid.npz",
+    "data_v3/geo/regions_dissolved.geojson"
+  ],
+  "provenance_metadata_changes": "Absolute input paths converted to analysis/, climate/ and cmfd/ roots. Original source/result hashes retained; public manifest uses delivered file hashes."
+}

@@ -1,0 +1,13 @@
+{
+  "common_cells": 3784,
+  "historical_periods": "1961–1990 and 1991–2014 for all six sources",
+  "identical_pairs_across_six_settings": true,
+  "pairs_per_setting": 8,
+  "models_per_setting": 5,
+  "future_joint_positive_comparisons": 48,
+  "future_joint_comparisons": 48,
+  "additive_closure_tolerance": 1e-12,
+  "alternative_conversions": 6,
+  "spei_reference_samples": 30,
+  "checks": "passed"
+}

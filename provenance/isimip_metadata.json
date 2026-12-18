@@ -1,0 +1,13 @@
+{
+  "doi": "10.48364/ISIMIP.842396.1",
+  "rightsList": [
+    {
+      "rights": "Creative Commons Zero v1.0 Universal",
+      "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc0-1.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "version_mapping": "Reference license only; matching to actual inputs remains unresolved."
+}

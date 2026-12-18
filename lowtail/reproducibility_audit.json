@@ -1,0 +1,86 @@
+{
+  "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+  "platform": "Linux-3.10.0-693.el7.x86_64-x86_64-with-glibc2.17",
+  "numpy": "2.3.1",
+  "pandas": "2.3.2",
+  "scipy": "1.16.1",
+  "xarray": "2026.9.0",
+  "calendar_test": "February 29 maps to February 28; March 1 remains aligned across leap and non-leap years",
+  "spei_standardisation": {
+    "plotting_position": "(rank-0.44)/(m+0.12), original m including missing entries",
+    "tail_rule": "numpy.interp clamps outside finite empirical support; final probability clipped to [1e-4,1-1e-4]",
+    "less_than_10_finite_references": "NaN",
+    "normal_bounds_for_30_finite_samples": [
+      -2.0837315252462685,
+      2.0837315252462663
+    ],
+    "tests": "monotonicity, endpoint saturation, insufficient-reference missingness passed"
+  },
+  "model_threshold_comparisons": [
+    {
+      "gcm": "IPSL-CM6A-LR",
+      "cf_pv_max_absolute_error": 2.9802322387695312e-08,
+      "cf_wind_max_absolute_error": 2.9802322387695312e-08
+    },
+    {
+      "gcm": "MRI-ESM2-0",
+      "cf_pv_max_absolute_error": 2.9802322387695312e-08,
+      "cf_wind_max_absolute_error": 2.9802322387695312e-08
+    },
+    {
+      "gcm": "MPI-ESM1-2-HR",
+      "cf_pv_max_absolute_error": 2.9802322387695312e-08,
+      "cf_wind_max_absolute_error": 2.9802322387695312e-08
+    },
+    {
+      "gcm": "GFDL-ESM4",
+      "cf_pv_max_absolute_error": 2.9802322387695312e-08,
+      "cf_wind_max_absolute_error": 2.9802322387695312e-08
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "cf_pv_max_absolute_error": 2.9802322387695312e-08,
+      "cf_wind_max_absolute_error": 2.9802322387695312e-08
+    }
+  ],
+  "additional_packages": {
+    "netCDF4": "1.7.3",
+    "h5netcdf": "1.6.4",
+    "h5py": "3.14.0",
+    "cftime": "1.6.4"
+  },
+  "spei_reference_completeness": [
+    {
+      "file": "analysis/l1_out/spei/spei_ref_GFDL-ESM4_1961_1990.npz",
+      "minimum_finite_references": 30,
+      "maximum_finite_references": 30
+    },
+    {
+      "file": "analysis/l1_out/spei/spei_ref_MPI-ESM1-2-HR_1961_1990.npz",
+      "minimum_finite_references": 30,
+      "maximum_finite_references": 30
+    },
+    {
+      "file": "analysis/l1_out/spei/spei_ref_UKESM1-0-LL_1961_1990.npz",
+      "minimum_finite_references": 30,
+      "maximum_finite_references": 30
+    },
+    {
+      "file": "analysis/l1_out/spei/spei_ref_MRI-ESM2-0_1961_1990.npz",
+      "minimum_finite_references": 30,
+      "maximum_finite_references": 30
+    },
+    {
+      "file": "analysis/l1_out/spei/spei_ref_IPSL-CM6A-LR_1961_1990.npz",
+      "minimum_finite_references": 30,
+      "maximum_finite_references": 30
+    }
+  ],
+  "code_sha256": {
+    "analysis/l1_convert.py": "5d43c8e71f8779bb455658530331f2fc9df3f8d3a61ee7568f4fe19e40fe378f",
+    "analysis/l1_hydro.py": "83a60c5414053783eb1523180a8310b1bdeef86340aec2a9912bcac60d05be44",
+    "analysis/l2_risk_gwl.py": "5c8b217abbcc1e0aae6e58b8b7f8b36b36a64fcc02655f54c0e8147a5c3f15a7",
+    "analysis/l1_hydro_gwl.py": "bb7c5c81db8352ae412601a025be2fc38239b84555c293c664708ce6de7068dd",
+    "analysis/lowtail_revision_20261217/lowtail_analysis.py": "41e750b1fd183916888d35796af2da9f4bd0efb164b5e503e9048b0e3cf314c9"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "release": "1.0.0",
+  "validation": "Local archive hashes, Python syntax, scientific consistency and all seven main/three supplementary figure plotting workflows passed. No fresh full upstream daily-field run is claimed.",
+  "python_packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1"
+  },
+  "scientific_data": "Original numeric CSVs preserved. Only the input-file path labels and provenance metadata were made portable.",
+  "license_authorization": "The authors explicitly selected MIT for original code and CC BY 4.0 for original derived results in this conversation."
+}

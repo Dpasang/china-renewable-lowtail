@@ -1,0 +1,5 @@
+# Data and documentation license
+
+The authors' original derived numerical results and documentation are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . Copyright (c) 2026 LiKe Ning and Yong Luo. Credit the authors, cite this version, link the license and indicate modifications. This applies to original results in lowtail/, source_tables/ and the derived diagnostic/summary tables in data_v3/.
+
+The software is licensed under MIT (LICENSE). The licenses do not replace third-party rights or imply ownership of original climate grids, dam attributes, administrative boundaries or hydrographic data. The dam-attribute subset data_v3/hydro_regions/dams_admin.csv includes GDAT-derived content; cite Zhang & Gu and the GDAT archive under its own CC BY 4.0 license. China grid masks identify the analysis support and are not official administrative boundary products. See docs/THIRD_PARTY_NOTICES.md for the included and excluded source material.
